@@ -19,7 +19,7 @@ Lo que nos separa del resto del mercado:
 |---|---|
 | Cursos sueltos de 8 horas | El sistema de formación completo |
 | Un diagnóstico en PDF | Una herramienta funcionando en producción |
-| Un instructor | Un programa con estándar, evidencia y constancia DS-3 |
+| Un instructor | Un programa con estándar, evidencia y constancia DC-3 |
 | Horas de consultoría | Entregables con criterios de aceptación |
 
 **Frase que resume el posicionamiento:** *no vendemos cursos; diseñamos y dejamos funcionando
@@ -66,7 +66,7 @@ cliente imparta el programa con su marca y sus instructores.
   consume horas nuevas por cada peso facturado.
 
 ### L4 · Impartición y talleres
-Los 55 programas del catálogo, de 10 o 16 horas, presenciales o en línea, con constancia DS-3.
+Los 55 programas del catálogo, de 10 o 16 horas, presenciales o en línea, con constancia DC-3.
 
 - **Cómo se cobra:** por grupo (10–30 participantes), no por persona.
 - **Función:** flujo de caja y prueba de bajo riesgo para clientes nuevos.
@@ -97,7 +97,7 @@ procedimiento. Funciona como un asistente experto disponible, no como un chat de
    **Meta: que lo recurrente cubra el costo fijo de la firma.**
 3. **Activos reutilizables.** Cada proyecto deposita marcos, plantillas y materiales en la
    biblioteca interna. El costo del siguiente programa baja proyecto tras proyecto.
-4. **Barrera de formalidad.** Registro STPS, constancias DS-3 y alineación a estándares de
+4. **Barrera de formalidad.** Registro STPS, constancias DC-3 y alineación a estándares de
    competencia dejan fuera a los competidores informales.
 5. **Estructura elástica.** Núcleo de socios + red de especialistas por proyecto. El costo
    variable se activa solo cuando hay proyecto.
@@ -153,7 +153,7 @@ ticket promedio · % de ingreso recurrente · clientes que suben de peldaño.
 - **Red de especialistas:** por proyecto, con contrato y confidencialidad.
 - **Estándar de entrega:** las cinco fases del sitio (Diagnóstico → Diseño → Desarrollo →
   Implementación → Medición); cada fase cierra con su entregable.
-- **Cumplimiento:** capacitador principal con registro STPS; constancias DS-3; alineación a
+- **Cumplimiento:** capacitador principal con registro STPS; constancias DC-3; alineación a
   estándares de competencia.
 - **IA:** se usa como herramienta interna de producción y como apoyo de práctica para el
   participante. Siempre con revisión humana antes de entregar.
