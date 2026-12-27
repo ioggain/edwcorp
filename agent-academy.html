@@ -143,6 +143,28 @@
   .cred .foot{margin-top:1.1rem;padding-top:.85rem;border-top:1px dashed rgba(255,255,255,.2);
     font-size:.76rem;color:#8e9ac4;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
 
+  /* FOTO DEL AGENTE */
+  .shot{position:relative;margin:0}
+  .shot img{width:100%;height:auto;display:block;border-radius:20px;
+    border:1px solid rgba(255,255,255,.16);box-shadow:0 34px 80px rgba(0,0,0,.5)}
+  .shot figcaption{margin-top:.7rem;font-size:.74rem;color:#7e8ab0;text-align:right}
+  .shot::after{content:"";position:absolute;inset:0;border-radius:20px;pointer-events:none;
+    background:linear-gradient(190deg,transparent 55%,rgba(10,20,48,.45))}
+
+  /* PLATAFORMAS */
+  .plats{display:grid;grid-template-columns:repeat(5,1fr);gap:.8rem;margin-top:clamp(26px,3.5vw,40px)}
+  @media (max-width:860px){.plats{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:520px){.plats{grid-template-columns:repeat(2,1fr)}}
+  .plat{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem .8rem 1.25rem;
+    transition:border-color .25s,box-shadow .25s,transform .25s var(--ease)}
+  .plat:hover{border-color:var(--aa);box-shadow:0 14px 34px rgba(109,79,240,.12);transform:translateY(-3px)}
+  .plat svg{width:30px;height:30px;color:var(--ink-2);transition:color .25s}
+  .plat:hover svg{color:var(--aa)}
+  .plat b{font-family:var(--fd);font-weight:500;font-size:.95rem;color:var(--ink);letter-spacing:-.01em}
+  .plat small{font-size:.72rem;color:var(--ink-3)}
+  .nota-marcas{margin-top:1.3rem;font-size:.76rem;color:var(--ink-3);max-width:70ch}
+
   /* CONTRASTE */
   .vs{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
   @media (max-width:760px){.vs{grid-template-columns:1fr}}
@@ -331,31 +353,53 @@
         </div>
       </div>
 
-      <aside class="cred" aria-label="Ejemplo de carta de competencias">
-        <div class="ch">
-          <b>Carta de competencias</b>
-          <span class="folio">EJEMPLO · EDW-AA-0001</span>
-        </div>
-        <div class="who">
-          <span class="av" aria-hidden="true">RC</span>
-          <span><b>“Rita”</b><small>Recepción y agenda · Turno 24/7</small></span>
-        </div>
-        <span class="gr">Grado 3 · Especialista</span>
-        <ul>
-          <li class="ok">Agenda, reagenda y confirma citas</li>
-          <li class="ok">Responde WhatsApp con el tono de la marca</li>
-          <li class="ok">Cotiza con la lista de precios vigente</li>
-          <li class="no">No autoriza descuentos</li>
-          <li class="no">No cancela sin visto bueno humano</li>
-        </ul>
-        <div class="foot">
-          <span>Escala a: Dirección comercial</span>
-          <span>Revalida: cada 6 meses</span>
-        </div>
-      </aside>
+      <figure class="shot">
+        <picture>
+          <source srcset="assets/agent-academy-hero.webp" type="image/webp" />
+          <img src="assets/agent-academy-hero.jpg" width="1100" height="1467" loading="eager" decoding="async"
+               alt="Agente de inteligencia artificial con saco y su diploma de graduación, acompañado por un directivo en una oficina corporativa" />
+        </picture>
+        <figcaption>Imagen ilustrativa generada con inteligencia artificial.</figcaption>
+      </figure>
     </div>
   </div>
 </header>
+
+<!-- ===================== PLATAFORMAS ===================== -->
+<section style="padding-bottom:clamp(40px,5vw,64px)">
+  <div class="wrap">
+    <div class="head reveal" style="margin-bottom:0">
+      <p class="eyebrow">Plataformas</p>
+      <h2>Entrenamos sobre el modelo que ya usas.</h2>
+      <p class="lead">No te amarramos a un proveedor. El plan de estudios, los exámenes y la carta de competencias de tu agente son tuyos: si mañana te conviene cambiar de modelo, el expediente se muda con él y vuelve a presentar examen.</p>
+    </div>
+
+    <div class="plats reveal">
+      <div class="plat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2c.6 4.9 5.1 9.4 10 10-4.9.6-9.4 5.1-10 10-.6-4.9-5.1-9.4-10-10C6.9 11.4 11.4 6.9 12 2Z"/></svg>
+        <b>Gemini</b><small>Google</small>
+      </div>
+      <div class="plat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>
+        <b>GPT</b><small>OpenAI</small>
+      </div>
+      <div class="plat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19 19 5M19 5v8M19 5h-8"/><path d="M5 19h6"/></svg>
+        <b>Grok</b><small>xAI</small>
+      </div>
+      <div class="plat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8.5 4 4 20M15.5 4 20 20M12 9l2.5 11M12 9 9.5 20"/></svg>
+        <b>Claude</b><small>Anthropic</small>
+      </div>
+      <div class="plat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V7l8 7 8-7v13"/></svg>
+        <b>Muse</b><small>Modelos de video e imagen</small>
+      </div>
+    </div>
+
+    <p class="nota-marcas">Los nombres y marcas mencionados pertenecen a sus respectivos titulares. Aparecen aquí solo para indicar sobre qué plataformas podemos entrenar a tu agente; mencionarlos no implica asociación, patrocinio ni respaldo. Si tu empresa ya tiene licencias contratadas, trabajamos sobre ellas antes de proponerte comprar otra cosa.</p>
+  </div>
+</section>
 
 <!-- ===================== QUÉ ES ===================== -->
 <section>
@@ -570,6 +614,49 @@
         <div class="row"><span class="nm">Tono de marca</span><span class="sc fail">76 %</span><span class="track"><span class="fill" style="width:76%"></span></span></div>
         <p class="verd"><b>Dictamen:</b> graduado con observación en tono de marca. Refuerzo de dos sesiones y nueva medición a los 30 días.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LA CARTA ===================== -->
+<section style="background:var(--deep);color:#fff;border-block:1px solid #16214a">
+  <div class="wrap">
+    <div class="exam">
+      <div class="reveal">
+        <p class="eyebrow" style="color:var(--aa-soft)">El documento</p>
+        <h2 style="color:#fff">La carta de competencias.</h2>
+        <p class="lead" style="color:#c3cbe8">Al graduarse, cada agente recibe una carta con folio y fecha. En una sola hoja dice qué sabe hacer, qué tiene prohibido hacer, a quién le entrega los casos que no le tocan y cuándo le toca volver a examinarse. Es el documento que le enseñas a tu equipo el día que el agente empieza a trabajar.</p>
+        <ul style="display:grid;gap:.6rem;margin-top:1.6rem">
+          <li style="font-size:.95rem;color:#ccd4ee;padding-left:1.5rem;position:relative"><span style="position:absolute;left:0;color:var(--aa-2)">&#9679;</span> Folio y fecha de emisión</li>
+          <li style="font-size:.95rem;color:#ccd4ee;padding-left:1.5rem;position:relative"><span style="position:absolute;left:0;color:var(--aa-2)">&#9679;</span> Skills verificadas en examen, una por una</li>
+          <li style="font-size:.95rem;color:#ccd4ee;padding-left:1.5rem;position:relative"><span style="position:absolute;left:0;color:var(--aa-2)">&#9679;</span> Límites explícitos, aprobados por ti</li>
+          <li style="font-size:.95rem;color:#ccd4ee;padding-left:1.5rem;position:relative"><span style="position:absolute;left:0;color:var(--aa-2)">&#9679;</span> A quién escala y en cuánto tiempo</li>
+          <li style="font-size:.95rem;color:#ccd4ee;padding-left:1.5rem;position:relative"><span style="position:absolute;left:0;color:var(--aa-2)">&#9679;</span> Fecha de revalidación</li>
+        </ul>
+      </div>
+
+      <aside class="cred reveal" aria-label="Ejemplo de carta de competencias">
+        <div class="ch">
+          <b>Carta de competencias</b>
+          <span class="folio">EJEMPLO · EDW-AA-0001</span>
+        </div>
+        <div class="who">
+          <span class="av" aria-hidden="true">RC</span>
+          <span><b>“Rita”</b><small>Recepción y agenda · Turno 24/7</small></span>
+        </div>
+        <span class="gr">Grado 3 · Especialista</span>
+        <ul>
+          <li class="ok">Agenda, reagenda y confirma citas</li>
+          <li class="ok">Responde WhatsApp con el tono de la marca</li>
+          <li class="ok">Cotiza con la lista de precios vigente</li>
+          <li class="no">No autoriza descuentos</li>
+          <li class="no">No cancela sin visto bueno humano</li>
+        </ul>
+        <div class="foot">
+          <span>Escala a: Dirección comercial</span>
+          <span>Revalida: cada 6 meses</span>
+        </div>
+      </aside>
     </div>
   </div>
 </section>

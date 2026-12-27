@@ -392,6 +392,12 @@
   .aa-steps div:hover{background:rgba(255,255,255,.13);border-color:#22d3c5}
   .aa-steps b{display:block;font-family:var(--fd);font-size:.72rem;font-weight:600;color:#22d3c5;letter-spacing:.1em}
   .aa-steps span{display:block;margin-top:.25rem;font-size:.85rem;color:#d3daf4;line-height:1.3}
+  .aa-shot{position:relative;margin:0}
+  .aa-shot img{width:100%;height:auto;display:block;border-radius:20px;
+    border:1px solid rgba(255,255,255,.16);box-shadow:0 34px 80px rgba(0,0,0,.5);
+    transition:transform .4s var(--ease)}
+  .aa-shot a:hover img{transform:translateY(-4px)}
+  .aa-shot figcaption{margin-top:.7rem;font-size:.74rem;color:#7e8ab0;text-align:right}
   .aa-card{background:linear-gradient(158deg,rgba(255,255,255,.12),rgba(255,255,255,.04));
     border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:1.35rem 1.4rem 1.45rem;
     box-shadow:0 24px 60px rgba(0,0,0,.34)}
@@ -661,22 +667,16 @@
         </div>
       </div>
 
-      <aside class="aa-card reveal" aria-label="Ejemplo de carta de competencias de un agente">
-        <div class="ch"><b>Carta de competencias</b><i>EJEMPLO · EDW-AA-0001</i></div>
-        <div class="who">
-          <span class="av" aria-hidden="true">RC</span>
-          <span><b>&ldquo;Rita&rdquo;</b><small>Recepción y agenda · Turno 24/7</small></span>
-        </div>
-        <span class="gr">Grado 3 · Especialista</span>
-        <ul>
-          <li class="ok">Agenda, reagenda y confirma citas</li>
-          <li class="ok">Responde WhatsApp con el tono de la marca</li>
-          <li class="ok">Cotiza con la lista de precios vigente</li>
-          <li class="no">No autoriza descuentos</li>
-          <li class="no">No cancela sin visto bueno humano</li>
-        </ul>
-        <div class="foot"><span>Escala a: Dirección comercial</span><span>Revalida: cada 6 meses</span></div>
-      </aside>
+      <figure class="aa-shot reveal">
+        <a href="agent-academy.html" aria-label="Conocer la IA Agent Academy">
+          <picture>
+            <source srcset="assets/agent-academy-hero.webp" type="image/webp" />
+            <img src="assets/agent-academy-hero.jpg" width="1100" height="1467" loading="lazy" decoding="async"
+                 alt="Agente de inteligencia artificial con saco y su diploma de graduación, acompañado por un directivo en una oficina corporativa" />
+          </picture>
+        </a>
+        <figcaption>Imagen ilustrativa generada con inteligencia artificial.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
