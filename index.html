@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>EdwCorp — Consultoría, innovación y formación para instituciones y empresas</title>
-<meta name="description" content="Ecosistemas de innovación, programas académicos, universidades corporativas, consultoría de negocios y educación, y tecnología educativa. 55 programas de capacitación listos. Chihuahua, México." />
+<meta name="description" content="Ecosistemas de innovación, programas académicos, universidades corporativas, consultoría de negocios y educación, y tecnología educativa. IA Agent Academy: entrenamos, graduamos y certificamos agentes de IA y armamos oficinas virtuales. 55 programas de capacitación listos. Chihuahua, México." />
 <meta name="theme-color" content="#08243c" />
 <link rel="icon" href="assets/isotipo.svg" />
 <link rel="apple-touch-icon" href="assets/isotipo.svg" />
@@ -365,6 +365,55 @@
   .fbottom{margin-top:2.6rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.13);
     display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#7791a9}
 
+  /* ---------- IA AGENT ACADEMY ---------- */
+  .aa{position:relative;overflow:hidden;background:#0a1430;color:#fff;border-block:1px solid #16214a}
+  .aa::before{content:"";position:absolute;inset:0;
+    background:radial-gradient(880px 500px at 10% 0%,rgba(109,79,240,.48),transparent 62%),
+               radial-gradient(720px 440px at 94% 92%,rgba(34,211,197,.24),transparent 60%)}
+  .aa .lines{position:absolute;inset:0;opacity:.5;
+    background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+    background-size:54px 54px;
+    mask-image:radial-gradient(72% 72% at 50% 42%,#000,transparent);
+    -webkit-mask-image:radial-gradient(72% 72% at 50% 42%,#000,transparent)}
+  .aa .wrap{position:relative;z-index:2}
+  .aa-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,3.6rem);align-items:center}
+  @media (max-width:940px){.aa-grid{grid-template-columns:1fr}}
+  .aa .eyebrow{color:#b9a8ff}
+  .aa .eyebrow::before{background:#b9a8ff}
+  .aa h2{color:#fff}
+  .aa h2 em{font-style:normal;background:linear-gradient(92deg,#b9a8ff,#22d3c5);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .aa .lead{color:#c3cbe8;margin-top:1rem;max-width:54ch}
+  .aa-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem;margin-top:1.8rem}
+  @media (max-width:700px){.aa-steps{grid-template-columns:repeat(2,1fr)}}
+  .aa-steps div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);
+    border-radius:11px;padding:.7rem .75rem .8rem;transition:background .22s,border-color .22s}
+  .aa-steps div:hover{background:rgba(255,255,255,.13);border-color:#22d3c5}
+  .aa-steps b{display:block;font-family:var(--fd);font-size:.72rem;font-weight:600;color:#22d3c5;letter-spacing:.1em}
+  .aa-steps span{display:block;margin-top:.25rem;font-size:.85rem;color:#d3daf4;line-height:1.3}
+  .aa-card{background:linear-gradient(158deg,rgba(255,255,255,.12),rgba(255,255,255,.04));
+    border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:1.35rem 1.4rem 1.45rem;
+    box-shadow:0 24px 60px rgba(0,0,0,.34)}
+  .aa-card .ch{display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    padding-bottom:.9rem;border-bottom:1px solid rgba(255,255,255,.17)}
+  .aa-card .ch b{font-family:var(--fd);font-size:.67rem;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;color:#22d3c5}
+  .aa-card .ch i{font-style:normal;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.67rem;color:#93a0c8}
+  .aa-card .who{display:flex;align-items:center;gap:.85rem;margin:1rem 0 .3rem}
+  .aa-card .av{width:46px;height:46px;border-radius:13px;flex:none;display:grid;place-items:center;
+    background:linear-gradient(145deg,#6d4ff0,#3a2a9c);color:#fff;font-family:var(--fd);font-weight:600}
+  .aa-card .who b{display:block;font-family:var(--fd);font-weight:500;font-size:1.05rem;color:#fff}
+  .aa-card .who small{display:block;font-size:.82rem;color:#9fabd4;margin-top:.1rem}
+  .aa-card .gr{display:inline-flex;margin-top:.9rem;font-size:.75rem;font-family:var(--fd);font-weight:500;
+    color:#06241f;background:#22d3c5;border-radius:999px;padding:.3em .85em}
+  .aa-card ul{margin-top:1rem;display:grid;gap:.42rem}
+  .aa-card li{font-size:.85rem;color:#ccd4ee;padding-left:1.35rem;position:relative;line-height:1.45}
+  .aa-card li.ok::before{content:"\2713";position:absolute;left:0;color:#22d3c5;font-weight:700}
+  .aa-card li.no::before{content:"\2715";position:absolute;left:0;color:#ff8f8f;font-weight:700}
+  .aa-card .foot{margin-top:1.1rem;padding-top:.85rem;border-top:1px dashed rgba(255,255,255,.2);
+    font-size:.75rem;color:#8e9ac4;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+
   .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
@@ -386,6 +435,7 @@
       <a href="#servicios">Servicios</a>
       <a href="#modalidades">Cómo trabajamos</a>
       <a href="#metodo">Método</a>
+      <a href="agent-academy.html">Agent Academy</a>
       <a href="diagnostico.html">Diagnóstico</a>
       <a href="catalogo.html">Catálogo</a>
       <a href="#socios">Socios</a>
@@ -550,7 +600,7 @@
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="M3 14l9 5 9-5"/></svg></div>
         <h3>Programas académicos</h3>
         <p>Para universidades y escuelas que abren o renuevan su oferta, desde la carrera completa hasta la materia.</p>
-        <ul class="sub"><li>Nueva oferta académica y modelo educativo</li><li>Currícula y programa por materia</li><li>Academia de inteligencia artificial</li><li>Universidad de bots y agentes</li></ul>
+        <ul class="sub"><li>Nueva oferta académica y modelo educativo</li><li>Currícula y programa por materia</li><li><a href="agent-academy.html">Academia de inteligencia artificial</a></li><li><a href="agent-academy.html">Universidad de bots y agentes</a></li></ul>
         <p class="keeps"><b>Te queda</b>Mapa curricular, programas de asignatura, materiales y expediente para RVOE.</p>
       </article>
 
@@ -585,6 +635,48 @@
         <ul class="sub"><li><a href="catalogo.html">Ver el catálogo completo</a></li><li><a href="diagnostico.html">Hacer el diagnóstico gratis</a></li></ul>
         <p class="keeps"><b>Te queda</b>Programa impartido, evaluación de aprendizaje y de satisfacción, y constancias.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== IA AGENT ACADEMY ===================== -->
+<section class="aa" id="academy">
+  <div class="lines" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="aa-grid">
+      <div class="reveal">
+        <p class="eyebrow">Nuevo · IA Agent Academy</p>
+        <h2>Entrenamos a tus agentes de IA. Y se <em>gradúan</em>.</h2>
+        <p class="lead">Una escuela para los agentes que van a trabajar en tu empresa. Cinco grados, plan de estudios, examen con tus casos reales y una carta de competencias que dice qué sabe hacer, qué no debe hacer y a quién le reporta. Cuando ya tienes varios graduados, los organizamos en una oficina virtual completa.</p>
+        <div class="aa-steps">
+          <div><b>GRADO 1</b><span>Sabe y contesta</span></div>
+          <div><b>GRADO 2</b><span>Usa tus herramientas</span></div>
+          <div><b>GRADO 3</b><span>Toma un proceso</span></div>
+          <div><b>GRADO 4</b><span>Coordina agentes</span></div>
+          <div><b>GRADO 5</b><span>Oficina virtual</span></div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-fill" href="agent-academy.html" style="background:#6d4ff0">Conocer la Academy</a>
+          <a class="btn btn-ghost" href="#contacto">Inscribir un agente</a>
+        </div>
+      </div>
+
+      <aside class="aa-card reveal" aria-label="Ejemplo de carta de competencias de un agente">
+        <div class="ch"><b>Carta de competencias</b><i>EJEMPLO · EDW-AA-0001</i></div>
+        <div class="who">
+          <span class="av" aria-hidden="true">RC</span>
+          <span><b>&ldquo;Rita&rdquo;</b><small>Recepción y agenda · Turno 24/7</small></span>
+        </div>
+        <span class="gr">Grado 3 · Especialista</span>
+        <ul>
+          <li class="ok">Agenda, reagenda y confirma citas</li>
+          <li class="ok">Responde WhatsApp con el tono de la marca</li>
+          <li class="ok">Cotiza con la lista de precios vigente</li>
+          <li class="no">No autoriza descuentos</li>
+          <li class="no">No cancela sin visto bueno humano</li>
+        </ul>
+        <div class="foot"><span>Escala a: Dirección comercial</span><span>Revalida: cada 6 meses</span></div>
+      </aside>
     </div>
   </div>
 </section>
@@ -856,7 +948,8 @@
             <option value="">Selecciona una opción</option>
             <option>Incubadora, hub, centro, torre o laboratorio de innovación</option>
             <option>Programa académico o currícula</option>
-            <option>Academia de IA o universidad de bots y agentes</option>
+            <option>IA Agent Academy: entrenar y certificar agentes</option>
+            <option>Oficina virtual con agentes de IA</option>
             <option>Universidad corporativa o planes de carrera</option>
             <option>Programa de formación a la medida</option>
             <option>Educación continua</option>
@@ -915,6 +1008,7 @@
           <li><a href="#servicios">Talento para empresas</a></li>
           <li><a href="#servicios">Consultoría de negocios y educación</a></li>
           <li><a href="#servicios">Tecnología para la educación</a></li>
+          <li><a href="agent-academy.html">IA Agent Academy</a></li>
           <li><a href="#modalidades">MicroCoach</a></li>
         </ul>
       </div>
